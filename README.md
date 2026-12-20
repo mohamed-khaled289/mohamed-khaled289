@@ -10,12 +10,12 @@ IT student at Tanta University, building mobile apps with Flutter and coursework
 
 ## Featured projects
 
-- [islami](https://github.com/mohamed-khaled-fci/islami) — Flutter Islamic app
-- [Booklyapp](https://github.com/mohamed-khaled-fci/Booklyapp) — Flutter book browsing app
-- [Notes_app](https://github.com/mohamed-khaled-fci/Notes_app) — Flutter notes app
-- [scholar_chat_app](https://github.com/mohamed-khaled-fci/scholar_chat_app) — Flutter chat app
-- [newsapp](https://github.com/mohamed-khaled-fci/newsapp) — Flutter news app
-- [contactapp](https://github.com/mohamed-khaled-fci/contactapp) — Flutter contacts app
+- [islami](https://github.com/mohamed-khaled289/islami) — Flutter Islamic app
+- [Booklyapp](https://github.com/mohamed-khaled289/Booklyapp) — Flutter book browsing app
+- [Notes_app](https://github.com/mohamed-khaled289/Notes_app) — Flutter notes app
+- [scholar_chat_app](https://github.com/mohamed-khaled289/scholar_chat_app) — Flutter chat app
+- [newsapp](https://github.com/mohamed-khaled289/newsapp) — Flutter news app
+- [contactapp](https://github.com/mohamed-khaled289/contactapp) — Flutter contacts app
 
 ## Currently
 
