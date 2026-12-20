@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Mohamed Khaled
 
-<!--
-**mohamed-khaled-fci/mohamed-khaled-fci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT student at Tanta University, building mobile apps with Flutter and coursework projects in Python.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Flutter & Dart — mobile app interfaces
+- Python — Artificial Intelligence, computer graphics, and signals coursework
+- C++ — programming fundamentals and small applications
+
+## Featured projects
+
+- [islami](https://github.com/mohamed-khaled-fci/islami) — Flutter Islamic app
+- [Booklyapp](https://github.com/mohamed-khaled-fci/Booklyapp) — Flutter book browsing app
+- [Notes_app](https://github.com/mohamed-khaled-fci/Notes_app) — Flutter notes app
+- [scholar_chat_app](https://github.com/mohamed-khaled-fci/scholar_chat_app) — Flutter chat app
+- [newsapp](https://github.com/mohamed-khaled-fci/newsapp) — Flutter news app
+- [contactapp](https://github.com/mohamed-khaled-fci/contactapp) — Flutter contacts app
+
+## Currently
+
+Building responsive Flutter user interfaces and learning by shipping small projects.
